@@ -1,27 +1,30 @@
-title: Root Scene
+title: office
 new-page: true
-go-to: main if started = 1; start_menu if started = 0
+is-hand: true
+max-cards: 1
+go-to: pokertable if startgame = 0
+
+# The root.scene.dry scene will be the initial scene when your player launch your game, it is mandatory. It is also where every scene goes when there are no further options.
+# due to the "go-to" condition being set the first scene doesn't actually start here but at the pokertable - as soon as the character visits the stadthalter, startgame will be set to 1 for the rest of the game
+# Lines beginning with a # are simple comments, and are ignored by dendry.
+# The new-page keyword means (when set to true) the content of the game will be cleared upon displaying this scene. Otherwise, it will be appended to the already visible text. (default is false)
 
 
-@start_menu
+- @deck
+- #citycharacters
+- #endweek
 
-= BlutreichNexus
+# Here, the main deck will be displayed. Clicking on the deck draws a card into your hand. Clicking on a card activates that card. after that, the pinned cards will be displayed.
 
-- @start: Start game
-- @credits: Credits
+# cards tagged as citycharacters and endweek with pinned card set to true will appear here
+# the conditions for the characters and endweek options have to be set in the cards themselves so that the characters only appear as long as you have actions left for this week and the endweek options only appear once you've used up all your actions. This has to be set for each card seperately.
 
+@deck
+title: This Week's Events
+is-deck: true
 
-@start
-on-arrival: started = 1
-new-page: true
+- #events1
 
-(text for introducing the game goes here, etc.)
+# all cards tagged events1 can be drawn from this deck
+# while normal scenes are identified by file names (or, if they are a sub-scene of a certain scene, as a line starting with "@name" within the scene document), cards are identified by their tags
 
-- @main: Main status
-
-
-@credits
-
-(Credits go here)
-
-- @start_menu: Back to menu

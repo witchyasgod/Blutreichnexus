@@ -1,0 +1,24 @@
+title: Poker Cards
+
+# while normal scenes are identified by file names (or, if they are a sub-scene of a certain scene, as a line starting with "@name" within the scene document), cards are identified by their tags
+
+@card1
+title: You win
+is-card: true
+new-page: true
+tags: pokerdeck
+card-image: img/hi.jpeg
+
+You get a royal flush and win the round.
+
+- @start: Return to your office
+
+@card2
+title: you lose
+is-card: true
+new-page: true
+tags: pokerdeck
+card-image: img/hi.jpg
+view-if: date > 0
+
+- @start: Return to your office

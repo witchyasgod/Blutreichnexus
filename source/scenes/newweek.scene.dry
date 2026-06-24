@@ -1,0 +1,13 @@
+title: New Week
+new-page: true
+on-departure: eventsleft += 3
+on-arrival: date -= 1
+
+# key scene that starts every week, changes date and resets the eventsleft quality
+
+A new week dawns.
+
+- @eventhub: You head to your office.
+
+
+

@@ -1,0 +1,7 @@
+title: Stadthalter
+new-page: true
+on-departure: startgame = 1
+
+You walk into Stadthalter's office
+
+- @newweek: Travel back to your city.

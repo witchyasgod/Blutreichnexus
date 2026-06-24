@@ -1,0 +1,14 @@
+title: start
+new-page: true
+is-hand: true
+max-cards: 3
+go-to: newweek if startgame = 1; message if startgame = 0
+
+
+
+@message
+
+Before you can enter your office, you are approached by a messenger, carrying important instructions: Visit the Stadthalter immediately
+
+- @stadthalter: Travel to Krakow to the guy's office
+

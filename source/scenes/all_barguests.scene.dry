@@ -1,0 +1,48 @@
+title: All Bar Guests
+
+#all barguests should appear here as new scenes - the regulars will be pinned cards tagged "regularsbar", the occassional visitors will cards tagged as "barguest"
+
+@Birnbaum
+title: Nathaniel Birnbaum
+is-card: true
+new-page: true
+tags: barguest
+
+- @birnbaumbarconvo: Approach Birnbaum.
+
+# this leads to a longer row of scenes in the file birnbaumconvo.scene.dry (scenes are identified by their filename if they are not subscenes found within the current scene file)
+
+
+@assimilatedjew
+title: Your Friend sth sth
+is-card: true
+new-page: true
+tags: barguest
+
+- @friendbarconvo: Approach your friend.
+
+
+@DrunkGuy
+title: Random Drunk
+is-pinned-card: true
+new-page: true
+tags: regularsbar
+
+He burps at you.
+
+- @newweek: Stare at him until the sun goes up.
+- @newweek1: Walk away in disgust and drink alone until the sun goes up.
+
+# newweek1 is the same scene as newweek, it had to be set as a different scene because dendry doesn't allow two options in the menu to lead to the same scene
+
+@alone
+title: Drink alone
+is-pinned-card: true
+new-page: true
+tags: regularsbar
+
+Your drink alone and feel nothing for a few hours.
+
+- @newweek: It is morning. Time to get to work.
+
+

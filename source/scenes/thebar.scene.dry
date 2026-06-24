@@ -1,0 +1,29 @@
+title: The Bar
+new-page: true
+is-hand: true
+max-cards: 2
+
+= The Bar
+
+# the "=" turns text into heading
+
+Choose who to sit with.
+
+# this is simple text
+
+- #regularsbar
+- @deck: Guests
+
+# regulars at the bar are pinned - speaking to any one of them will end the bar scene and bring the player to next week.
+
+
+@deck
+title: Bar Guests
+is-deck: true
+
+- #barguest
+
+# cards with the tag barguests will randomly appear here and you can pull three cards before choosing - talking to any one of them will end the bar scene and bring the player to next week.
+
+
+

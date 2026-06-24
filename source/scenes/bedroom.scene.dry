@@ -1,0 +1,10 @@
+title: bedroom
+new-page: true
+
+You sleep...
+
+- @newweek: ...dreamlessly.
+- @newweek1: ...tossing and turning.
+
+# newweek1 is the same scene as newweek, it had to be set as a different scene because dendry doesn't allow two options in the menu to lead to the same scene
+

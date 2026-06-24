@@ -1,0 +1,6 @@
+name: Date measured in weeks (countdown)
+initial: 12
+max: 12
+min: 0
+
+# in order to have a countdown, I have set the initial date to 12 (implying 12 weeks until the election) - every time the player enters the newweek or newweek1 scene, the value decreases by 1

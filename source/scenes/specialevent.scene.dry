@@ -1,0 +1,18 @@
+title: Cards
+
+# we could collect "fixed" events that happen at a certain date here
+
+@fixedevent1
+title: You are greeted by your assistant.
+subtitle: A terrible article has been written.
+is-card: true
+new-page: true
+tags: specialevent
+view-if: date = 10
+
+# this event will appear in the eventhub once the second week passes.
+
+
+something happens
+
+- @root: Return to your office.

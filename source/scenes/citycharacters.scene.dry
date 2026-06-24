@@ -1,0 +1,29 @@
+title: Characters in the city
+
+@birnbaum
+title: Birnbaum
+is-pinned-card: true
+new-page: true
+tags: citycharacters
+view-if: eventsleft > 0
+on-departure: eventsleft -= 1
+
+# view-if makes sure that once the player has no more events left, event cards won't be available to them anymore - needs to be set for every card tagged "citycharacters"
+# on-departure makes sure that the player loses one action for this week when playing this card  - needs to be set for every card tagged "citycharacters"
+
+yap with bitches.
+
+- @root: return to office.
+
+
+@zionist
+title: zionist
+is-pinned-card: true
+new-page: true
+tags: citycharacters
+view-if: eventsleft > 0
+on-departure: eventsleft -= 1
+
+yap with bitches.
+
+- @root: return to office.

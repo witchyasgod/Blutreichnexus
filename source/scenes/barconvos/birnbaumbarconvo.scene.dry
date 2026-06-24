@@ -1,0 +1,70 @@
+title: Talk to Birnbaum at Bar
+new-page: false
+on-arrival: blutbaum += 1
+
+# blutbaum (the ship) has been set as a seperate quality in a quality file
+# however it is also possible not to set a quality in a seperate document, but just mention it in a scene - in that case it will by default be assumed to be zero at the start of the game (so for example even in this case it's not really necessary to create a seperate file for it, I just did it for Überblicks sake)
+
+He glares at you as you sit down next to him.
+
+- @staring: Glare back.
+- @speak: "Hello, Nathaniel.
+
+@staring
+new-page: false
+
+#this is the scene the @staring option leads to
+
+You stare at each other.
+
+- @continue: Continue.
+
+@continue
+new-page: false
+on-arrival: blutbaum += 1
+
+As the minutes pass you slowly come to an understanding.
+
+The corner of his mouth twitches.
+
+You sit next to each other in comfortable silence until the sun comes up.
+
+- @newweek: Head to work with a lightness in your heart. And perhaps something more.
+
+
+@speak
+new-page: false
+
+#this is the scene the @speak option leads to
+
+He doesn't deign to respond.
+
+- @insult: "Not going too well with the campain, is it?"
+- @friendly: "Let me invite you to a drink, my friend."
+- @leave: Leave him alone.
+
+@insult
+new-page: false
+
+blablablabla
+
+- @newweek: Head to work.
+
+
+@friendly
+new-page: false
+on-arrival: blutbaum += 1
+
+blablabla
+
+- @newweek: Head to work.
+
+
+@leave
+new-page: false
+on-arrival: blutbaum -= 1
+
+You leave and drink alone.
+
+- @newweek: Head to work.
+

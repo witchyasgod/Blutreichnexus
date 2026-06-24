@@ -2,8 +2,24 @@ title: Status
 new-page: true
 is-special: true
 
-= Status
+# this scene will always appear as the sidebar in the game.
 
-This is displayed in the sidebar, and can be used to show various things.
 
-Magic [+ magic : qmagic +]
+= [+ date : qdate +]
+# this format makes the date appear not as the quality itself but the "qdisplay" set to the quality (since the quality is always a number, I have set the qdisplay to be dates, although the dates are currently wrong)
+
+Weeks left until election: [+ date +]
+Actions left for this week: [+ eventsleft +]
+
+Crimes Committed:
+
+
+= Relations
+
+The People Love You.
+
+
+
+= City
+
+Money: [+ money +]

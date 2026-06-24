@@ -1,0 +1,10 @@
+title: New Week 1
+new-page: true
+on-departure: eventsleft += 3
+on-arrival: date -= 1
+
+# newweek1 is the same scene as newweek, it had to be set as a different scene because dendry doesn't allow two options in the menu to lead to the same scene
+
+A new week dawns.
+
+- @eventhub: You head to your office.

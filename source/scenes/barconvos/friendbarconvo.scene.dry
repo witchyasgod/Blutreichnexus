@@ -1,0 +1,17 @@
+title: Speak to your friend.
+new-page: false
+
+You talk for hours.
+
+The sun comes up and you are telling a joke.
+
+- @continue: "A Jew, a Pole and a Ruthenian walk into a bar..."
+
+@continue
+new-page: false
+
+"A Jew, a Pole and a Ruthenian walk into a bar..."
+
+Uproarious laughter. You have told each other this joke hundreds of times and there is truly no need to say anything more. Which is just as well because it is time to head to the office.
+
+- @newweek: Head to work.

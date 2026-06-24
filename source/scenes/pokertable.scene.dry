@@ -1,0 +1,30 @@
+title: poker
+new-page: true
+is-hand: true
+max-cards: 1
+
+= The Poker Table
+
+# the "=" turns text into heading
+
+You are sitting at a poker table with four men.
+
+# this is simple text
+
+- #pokerplayers: The Players
+- @deck: Play Poker
+
+# the pokerplayers are pinned cards (available in a different document). pinned cards always appear second. maybe we should write instructions that in this case they should be viewed before playing poker?
+
+
+@deck
+title: Play Poker
+is-deck: true
+
+- #pokerdeck
+
+# cards with the tag pokerdeck will randomly appear here - we can probably write a bunch of different cards with different dialogues, and set some of them as more early game or late game outcomes and/or make some of the outcomes/dialogues conditional to certain time having passed - all of that needs to be done within the cards themselves
+
+
+
+

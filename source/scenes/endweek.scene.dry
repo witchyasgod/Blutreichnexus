@@ -1,0 +1,32 @@
+title: Ending The Week
+
+# all of the options here will eventually lead to the event newweek or newweek1
+
+@poker
+title: Poker
+is-pinned-card: true
+new-page: false
+tags: endweek
+view-if: eventsleft = 0
+
+- @pokertable: End the week at the poker table.
+
+
+@bed
+title: Sleep
+is-pinned-card: true
+new-page: false
+tags: endweek
+view-if: eventsleft = 0
+
+- @bedroom: End the week in bed.
+
+
+@bar
+title: Bar
+is-pinned-card: true
+new-page: false
+tags: endweek
+view-if: eventsleft = 0
+
+- @thebar: End the week at the bar.

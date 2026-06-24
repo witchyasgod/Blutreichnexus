@@ -1,0 +1,10 @@
+title: For Fixed Events
+new-page: false
+
+# this hub exists only in case there are fixed events we want to happen at certain times - the tag of those shall be set to "specialevent" and a "view-if" condition set (for example a specific week or a specific threshhold being crossed)
+# if there is no fixed event for this week, this will simply produce a "Continue..." button which leads to the root scene (aka the office)
+
+- #specialevent
+
+
+

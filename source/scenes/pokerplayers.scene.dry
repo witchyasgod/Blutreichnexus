@@ -1,0 +1,23 @@
+title: Poker Players
+
+
+# these are just descriptions/background info on characters with no choices to be made (set as new-page false so that it is part of the scene) - interactions happen during the poker game itself.
+
+@pokerplayer1
+title: Polish Judge
+is-pinned-card: true
+new-page: false
+tags: pokerplayers
+
+The Polih judge is besties with the cops :)
+
+
+
+@pokerplayer2
+title: name name name
+subtitle: Description of Pinned Card 2
+is-pinned-card: true
+new-page: false
+tags: pokerplayers
+
+assimilated jew

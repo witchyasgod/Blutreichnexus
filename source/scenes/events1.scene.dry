@@ -1,0 +1,17 @@
+title: Events
+
+
+@card1
+title: Card 1 - challenges
+is-card: true
+new-page: true
+tags: events1
+view-if: eventsleft > 0
+on-departure: eventsleft -= 1
+
+# view-if makes sure that once the player has no more events left, event cards won't be available to them anymore - needs to be set for every card tagged "events1"
+# on-departure makes sure that the player loses one action for this week when playing this card - needs to be set for every card tagged "events1"
+
+something happens
+
+- @root: Return to your office.
